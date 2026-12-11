@@ -1,0 +1,33 @@
+Starting SpeedyWeather.jl run_0001 on Fri, 11 Dec 2026 02:22:49
+Integrating:
+SpectralGrid{Spectrum{...}, RingGrids.FullClenshawGrid{...}}
+├ Number format: Float64
+├ Spectral:      T64 LowerTriangularMatrix, 2144 harmonics
+├ Grid:          127-ring RingGrids.FullClenshawGrid, 32512 grid points
+├ Resolution:    1.13°, 125km (at 6371km radius)
+├ Vertical:      4-layer atmosphere
+└ Architecture:  GPU(CUDACore.CUDAKernels.CUDABackend(false, true)) using CUDACore.CuArray
+Time: 30.0 days at Δt = 1200.0s
+
+All data will be stored in /storage5/github-action-runners/actions-runner-3/_work/NumericalEarth.jl/NumericalEarth.jl/docs/src/literated/run_0001
+
+  5%, ETA: 5:19:06, ,   Inf millenia/day
+ 10%, ETA: 2:35:45, ,   Inf millenia/day
+ 15%, ETA: 1:40:57, ,   Inf millenia/day
+ 20%, ETA: 1:13:18, ,   Inf millenia/day
+ 25%, ETA: 0:56:30, ,   Inf millenia/day
+ 30%, ETA: 0:45:09, ,   Inf millenia/day
+ 35%, ETA: 0:36:53, ,   Inf millenia/day
+ 40%, ETA: 0:30:34, ,   Inf millenia/day
+ 45%, ETA: 0:25:32, ,   Inf millenia/day
+ 50%, ETA: 0:21:24, ,   Inf millenia/day
+ 55%, ETA: 0:17:56, ,   Inf millenia/day
+ 60%, ETA: 0:14:58, ,   Inf millenia/day
+ 65%, ETA: 0:12:22, ,   Inf millenia/day
+ 70%, ETA: 0:10:04, ,   Inf millenia/day
+ 75%, ETA: 0:08:00, ,   Inf millenia/day
+ 80%, ETA: 0:06:08, ,   Inf millenia/day
+ 85%, ETA: 0:04:25, ,   Inf millenia/day
+ 90%, ETA: 0:02:51, ,   Inf millenia/day
+ 95%, ETA: 0:01:23, ,   Inf millenia/day
+100%, ETA: 0:00:01, ,   Inf millenia/day
